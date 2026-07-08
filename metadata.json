@@ -1,0 +1,6 @@
+{
+  "name": "Magizh Studio",
+  "description": "Premium wedding photography client portal with Tinder-swipe photo selection and Google Workspace sync (Drive, Sheets, Calendar, Gmail).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
